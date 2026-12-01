@@ -1,0 +1,91 @@
+# Second Highest Salary
+
+![Difficulty](https://img.shields.io/badge/Difficulty-Medium-yellow)
+
+## Problem
+
+Table: `Employee`
+
+```
++-------------+------+
+| Column Name | Type |
++-------------+------+
+| id          | int  |
+| salary      | int  |
++-------------+------+
+id is the primary key (column with unique values) for this table.
+Each row of this table contains information about the salary of an employee.
+
+```
+
+ 
+
+Write a solution to find the second highest  **distinct**  salary from the `Employee` table. If there is no second highest salary, return `null (return None in Pandas)`.
+
+The result format is in the following example.
+
+ 
+
+ **Example 1:** 
+
+```
+Input: 
+Employee table:
++----+--------+
+| id | salary |
++----+--------+
+| 1  | 100    |
+| 2  | 200    |
+| 3  | 300    |
++----+--------+
+Output: 
++---------------------+
+| SecondHighestSalary |
++---------------------+
+| 200                 |
++---------------------+
+
+```
+
+ **Example 2:** 
+
+```
+Input: 
+Employee table:
++----+--------+
+| id | salary |
++----+--------+
+| 1  | 100    |
++----+--------+
+Output: 
++---------------------+
+| SecondHighestSalary |
++---------------------+
+| null                |
++---------------------+
+
+```
+
+## Solution
+
+**Language:** SQL  
+**Runtime:** 242 ms (beats 90.70%)  
+**Memory:** 0B (beats 100.00%)  
+**Submitted:** 2026-12-01T05:53:31.830Z  
+
+```sql
+# Write your MySQL query statement below
+WITH RankedEmployees AS (
+            SELECT salary, 
+                DENSE_RANK() OVER(
+                    ORDER BY salary DESC
+                ) AS rnk 
+            FROM Employee
+)
+SELECT MAX(salary) as SecondHighestSalary FROM RankedEmployees WHERE rnk = 2;
+
+```
+
+---
+
+[View on LeetCode](https://leetcode.com/problems/second-highest-salary/)
