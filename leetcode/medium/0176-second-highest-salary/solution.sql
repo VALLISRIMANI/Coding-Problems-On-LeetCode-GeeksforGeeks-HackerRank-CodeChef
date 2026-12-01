@@ -6,4 +6,4 @@ WITH RankedEmployees AS (
                 ) AS rnk 
             FROM Employee
 )
-SELECT MAX(salary) as SecondHighestSalary FROM RankedEmployees WHERE rnk = 2;
+SELECT MAX(salary) AS SecondHighestSalary FROM RankedEmployees WHERE rnk = 2;
