@@ -59,9 +59,9 @@ Output:
 ## Solution
 
 **Language:** SQL  
-**Runtime:** 81 ms  
-**Memory:** 0B  
-**Submitted:** 2026-12-02T16:10:04.496Z  
+**Runtime:** 1023 ms (beats 11.84%)  
+**Memory:** 0B (beats 100.00%)  
+**Submitted:** 2026-12-02T16:10:11.416Z  
 
 ```sql
 # Write your MySQL query statement below
