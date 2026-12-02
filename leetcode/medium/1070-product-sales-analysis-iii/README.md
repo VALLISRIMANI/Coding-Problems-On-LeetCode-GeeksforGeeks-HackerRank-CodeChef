@@ -59,16 +59,16 @@ Output:
 ## Solution
 
 **Language:** SQL  
-**Runtime:** 1206 ms (beats 5.67%)  
-**Memory:** 0B (beats 100.00%)  
-**Submitted:** 2026-12-02T16:09:25.928Z  
+**Runtime:** 81 ms  
+**Memory:** 0B  
+**Submitted:** 2026-12-02T16:10:04.496Z  
 
 ```sql
 # Write your MySQL query statement below
 WITH FilteredData AS (
     SELECT 
         product_id,
-        year AS first_year,
+        year,
         quantity,
         price,
         RANK() OVER(
@@ -80,7 +80,7 @@ WITH FilteredData AS (
 
 SELECT 
     product_id, 
-    first_year, 
+    year AS first_year, 
     quantity,
     price
 FROM FilteredData
