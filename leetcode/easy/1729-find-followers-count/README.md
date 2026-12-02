@@ -58,9 +58,9 @@ The followers of 2 are {0,1}
 ## Solution
 
 **Language:** SQL  
-**Runtime:** 88 ms  
-**Memory:** 0B  
-**Submitted:** 2026-12-02T16:12:00.768Z  
+**Runtime:** 466 ms (beats 95.63%)  
+**Memory:** 0B (beats 100.00%)  
+**Submitted:** 2026-12-02T16:12:05.764Z  
 
 ```sql
 # Write your MySQL query statement below
