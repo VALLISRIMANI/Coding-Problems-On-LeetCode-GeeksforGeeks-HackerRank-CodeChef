@@ -84,20 +84,19 @@ Explanation: There are no single numbers in the input table so we return null.
 ## Solution
 
 **Language:** SQL  
-**Runtime:** 427 ms (beats 83.11%)  
+**Runtime:** 384 ms (beats 87.74%)  
 **Memory:** 0B (beats 100.00%)  
-**Submitted:** 2026-10-04T06:46:00.035Z  
+**Submitted:** 2026-12-02T16:20:02.165Z  
 
 ```sql
 # Write your MySQL query statement below
-
 SELECT MAX(num) AS num 
 FROM (
     SELECT num 
     FROM MyNumbers 
     GROUP BY num 
-    HAVING COUNT(num) = 1 
-) AS unique_numbers;
+    HAVING COUNT(*) = 1
+) AS SingleNumbers;
 ```
 
 ---
