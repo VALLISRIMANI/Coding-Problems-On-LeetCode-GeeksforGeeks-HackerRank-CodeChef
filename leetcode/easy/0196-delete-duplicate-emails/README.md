@@ -58,17 +58,18 @@ Explanation: john@example.com is repeated two times. We keep the row with the sm
 ## Solution
 
 **Language:** SQL  
-**Runtime:** 827 ms (beats 83.62%)  
+**Runtime:** 1308 ms (beats 8.07%)  
 **Memory:** 0B (beats 100.00%)  
-**Submitted:** 2026-09-20T12:07:11.416Z  
+**Submitted:** 2026-12-03T15:17:55.105Z  
 
 ```sql
 # Write your MySQL query statement below
-DELETE p1 
+DELETE p1
 FROM Person p1
-JOIN Person p2 
-  ON p1.email = p2.email 
- AND p1.id > p2.id;
+JOIN Person p2
+ON p1.email = p2.email
+WHERE p1.id > p2.id;
+
 ```
 
 ---
