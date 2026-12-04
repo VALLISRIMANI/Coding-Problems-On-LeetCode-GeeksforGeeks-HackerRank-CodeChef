@@ -53,9 +53,9 @@ Output:
 ## Solution
 
 **Language:** SQL  
-**Runtime:** 343 ms (beats 29.22%)  
+**Runtime:** 416 ms (beats 16.21%)  
 **Memory:** 0B (beats 100.00%)  
-**Submitted:** 2026-10-08T15:33:58.337Z  
+**Submitted:** 2026-12-04T17:03:05.484Z  
 
 ```sql
 # Write your MySQL query statement below
@@ -64,10 +64,7 @@ SELECT
     y,
     z,
     CASE
-        WHEN x + y > z
-         AND x + z > y
-         AND y + z > x
-        THEN 'Yes'
+        WHEN x + y > z AND x + z > y AND y + z > x THEN 'Yes'
         ELSE 'No'
     END AS triangle
 FROM Triangle;
