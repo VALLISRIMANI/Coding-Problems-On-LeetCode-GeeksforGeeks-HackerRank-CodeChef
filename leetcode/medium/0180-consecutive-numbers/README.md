@@ -57,9 +57,9 @@ Explanation: 1 is the only number that appears consecutively for at least three 
 ## Solution
 
 **Language:** SQL  
-**Runtime:** 1011 ms (beats 5.50%)  
+**Runtime:** 569 ms (beats 72.74%)  
 **Memory:** 0B (beats 100.00%)  
-**Submitted:** 2026-10-19T15:46:03.092Z  
+**Submitted:** 2026-12-05T14:56:15.602Z  
 
 ```sql
 # Write your MySQL query statement below
