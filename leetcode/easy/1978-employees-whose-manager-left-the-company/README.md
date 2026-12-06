@@ -62,9 +62,9 @@ Joziah's manager is employee 6, who left the company because there is no row for
 ## Solution
 
 **Language:** SQL  
-**Runtime:** 81 ms  
-**Memory:** 0B  
-**Submitted:** 2026-12-06T14:43:55.098Z  
+**Runtime:** 307 ms (beats 88.24%)  
+**Memory:** 0B (beats 100.00%)  
+**Submitted:** 2026-12-06T14:43:58.916Z  
 
 ```sql
 # Write your MySQL query statement below
