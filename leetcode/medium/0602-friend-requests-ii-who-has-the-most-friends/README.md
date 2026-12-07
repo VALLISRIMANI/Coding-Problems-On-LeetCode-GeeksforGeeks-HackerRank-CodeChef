@@ -60,9 +60,9 @@ The person with id 3 is a friend of people 1, 2, and 4, so he has three friends 
 ## Solution
 
 **Language:** SQL  
-**Runtime:** 291 ms (beats 89.05%)  
+**Runtime:** 259 ms (beats 94.88%)  
 **Memory:** 0B (beats 100.00%)  
-**Submitted:** 2026-11-25T15:58:41.826Z  
+**Submitted:** 2026-12-07T16:11:22.527Z  
 
 ```sql
 # Write your MySQL query statement below
