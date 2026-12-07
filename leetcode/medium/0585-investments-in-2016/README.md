@@ -69,13 +69,12 @@ So, the result is the sum of tiv_2016 of the first and last record, which is 45.
 ## Solution
 
 **Language:** SQL  
-**Runtime:** 819 ms (beats 14.74%)  
+**Runtime:** 647 ms (beats 67.06%)  
 **Memory:** 0B (beats 100.00%)  
-**Submitted:** 2026-10-02T14:16:51.748Z  
+**Submitted:** 2026-12-07T16:12:01.262Z  
 
 ```sql
 # Write your MySQL query statement below
-
 WITH investments AS (
     SELECT tiv_2016, 
         COUNT(*) OVER (
