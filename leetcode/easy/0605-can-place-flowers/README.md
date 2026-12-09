@@ -40,9 +40,9 @@ Output: false
 ## Solution
 
 **Language:** Java  
-**Runtime:** 1 ms (beats 99.36%)  
-**Memory:** 47.3 MB (beats 70.97%)  
-**Submitted:** 2026-11-15T15:27:00.651Z  
+**Runtime:** 1 ms (beats 99.85%)  
+**Memory:** 47.6 MB (beats 15.30%)  
+**Submitted:** 2026-12-09T14:01:34.393Z  
 
 ```java
 class Solution {
