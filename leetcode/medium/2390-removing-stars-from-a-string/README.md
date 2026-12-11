@@ -20,6 +20,8 @@ Return  *the string after  **all**  stars have been removed*.
 
  
 
+Original
+Java
  **Example 1:** 
 
 ```
@@ -52,33 +54,13 @@ Explanation: The entire string is removed, so we return an empty string.
 ## Solution
 
 **Language:** Java  
-**Runtime:** 31 ms (beats 77.42%)  
-**Memory:** 48.2 MB (beats 46.58%)  
-**Submitted:** 2026-08-28T10:47:38.613Z  
+**Runtime:** 32 ms (beats 72.65%)  
+**Memory:** 47.2 MB (beats 89.38%)  
+**Submitted:** 2026-12-11T15:44:31.946Z  
 
 ```java
 class Solution {
     public String removeStars(String s) {
-        /*Stack<Character> st = new Stack<>();
-
-        for (int i = 0; i < s.length(); i++) {
-            char ch = s.charAt(i);
-
-            if (!st.isEmpty() && ch == '*') {
-                st.pop();
-            } else {
-                st.push(ch);
-            }
-        }
-        
-        StringBuilder sb = new StringBuilder();
-        while (!st.isEmpty()) {
-            sb.insert(0, st.pop());
-        }
-
-        return sb.toString();*/
-
-        
         StringBuilder sb = new StringBuilder();
 
         for (int i = 0; i < s.length(); i++) {
