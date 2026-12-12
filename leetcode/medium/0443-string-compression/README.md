@@ -63,9 +63,9 @@ After modifying the input array in-place, the first 4 characters of chars should
 ## Solution
 
 **Language:** Java  
-**Runtime:** 0 ms  
-**Memory:** 42.2 MB  
-**Submitted:** 2026-12-12T15:59:24.328Z  
+**Runtime:** 1 ms (beats 99.98%)  
+**Memory:** 44.7 MB (beats 76.03%)  
+**Submitted:** 2026-12-12T15:59:33.272Z  
 
 ```java
 class Solution {
