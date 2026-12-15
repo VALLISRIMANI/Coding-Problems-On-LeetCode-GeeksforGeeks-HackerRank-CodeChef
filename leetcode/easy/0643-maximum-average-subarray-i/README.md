@@ -10,6 +10,8 @@ Find a contiguous subarray whose  **length is equal to**  `k` that has the maxim
 
  
 
+Original
+Java
  **Example 1:** 
 
 ```
@@ -38,31 +40,25 @@ Output: 5.00000
 ## Solution
 
 **Language:** Java  
-**Runtime:** 5 ms (beats 31.80%)  
-**Memory:** 69.8 MB (beats 10.62%)  
-**Submitted:** 2026-08-22T05:01:57.385Z  
+**Runtime:** 3 ms (beats 89.75%)  
+**Memory:** 69.3 MB (beats 26.15%)  
+**Submitted:** 2026-12-15T09:52:32.120Z  
 
 ```java
 class Solution {
     public double findMaxAverage(int[] nums, int k) {
-        double maxAverage = 0;
-
-        int n = nums.length;
-        double sum = 0;
-
+        int sum = 0;
         for (int i = 0; i < k; i++) {
             sum += nums[i];
         }
 
-        maxAverage = sum / k;
-
-        for (int i = k; i < n; i++) {
-            sum -= nums[i - k];
-            sum += nums[i];
-            maxAverage = Math.max(maxAverage, sum / k);
+        int maxSum = sum;
+        for (int i = k; i < nums.length; i++) {
+            sum += nums[i] - nums[i - k];
+            maxSum = Math.max(maxSum, sum);
         }
 
-        return maxAverage;
+        return (double) maxSum / k;
     }
 }
 ```
