@@ -10,6 +10,8 @@ Given a string `s` and an integer `k`, return  *the maximum number of vowel lett
 
  
 
+Original
+Java
  **Example 1:** 
 
 ```
@@ -48,37 +50,45 @@ Explanation: "lee", "eet" and "ode" contain 2 vowels.
 ## Solution
 
 **Language:** Java  
-**Runtime:** 20 ms (beats 30.21%)  
-**Memory:** 45.8 MB (beats 96.21%)  
-**Submitted:** 2026-10-29T07:09:15.354Z  
+**Runtime:** 13 ms (beats 75.52%)  
+**Memory:** 45.9 MB (beats 60.65%)  
+**Submitted:** 2026-12-15T09:58:03.148Z  
 
 ```java
 class Solution {
     public int maxVowels(String s, int k) {
-        int maxVowels = Integer.MIN_VALUE;
         int vowels = 0;
-
         for (int i = 0; i < k; i++) {
-            if("aeiou".indexOf(s.charAt(i)) != -1) {
+            if (isVowel(s.charAt(i))) {
                 vowels++;
             }
         }
 
-        maxVowels = Math.max(maxVowels, vowels);
+        int maxVowels = vowels;
+        if (maxVowels == k) {
+            return k;
+        }
 
         for (int i = k; i < s.length(); i++) {
-            if("aeiou".indexOf(s.charAt(i - k)) != -1) {
+            if (isVowel(s.charAt(i - k))) {
                 vowels--;
             }
-
-            if("aeiou".indexOf(s.charAt(i)) != -1) {
+            if (isVowel(s.charAt(i))) {
                 vowels++;
             }
-
-            maxVowels = Math.max(maxVowels, vowels);
+            if (vowels > maxVowels) {
+                maxVowels = vowels;
+                if (maxVowels == k) {
+                    return k;
+                }
+            }
         }
 
         return maxVowels;
+    }
+
+    private boolean isVowel(char c) {
+        return c == 'a' || c == 'e' || c == 'i' || c == 'o' || c == 'u';
     }
 }
 ```
