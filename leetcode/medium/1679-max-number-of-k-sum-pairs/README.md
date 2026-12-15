@@ -46,27 +46,27 @@ There are no more pairs that sum up to 6, hence a total of 1 operation.
 ## Solution
 
 **Language:** Java  
-**Runtime:** 23 ms (beats 98.23%)  
-**Memory:** 68.6 MB (beats 55.98%)  
-**Submitted:** 2026-12-15T09:43:16.780Z  
+**Runtime:** 40 ms (beats 15.25%)  
+**Memory:** 66.9 MB (beats 95.40%)  
+**Submitted:** 2026-12-15T09:46:43.998Z  
 
 ```java
 class Solution {
     public int maxOperations(int[] nums, int k) {
         int operations = 0;
+        Map<Integer, Integer> map = new HashMap<>();
 
-        Arrays.sort(nums);
-        int left = 0, right = nums.length - 1;
-        
-        while (left < right) {
-            if (nums[left] + nums[right] == k) {
+        for (int num : nums) {
+            int needed = k - num;
+            if (map.containsKey(needed)) {
                 operations++;
-                left++;
-                right--;
-            } else if (nums[left] + nums[right] < k) {
-                left++;
+                map.put(needed, map.get(needed) - 1);
+
+                if (map.get(needed) == 0) {
+                    map.remove(needed);
+                }
             } else {
-                right--;
+                map.put(num, map.getOrDefault(num, 0) + 1);
             }
         }
 
