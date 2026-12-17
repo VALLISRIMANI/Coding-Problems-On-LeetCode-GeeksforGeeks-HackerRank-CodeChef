@@ -63,9 +63,9 @@ Right sum = nums[1] + nums[2] = 1 + -1 = 0
 ## Solution
 
 **Language:** Java  
-**Runtime:** 0 ms  
-**Memory:** 41.3 MB  
-**Submitted:** 2026-12-17T12:09:57.430Z  
+**Runtime:** 1 ms (beats 100.00%)  
+**Memory:** 46.6 MB (beats 82.46%)  
+**Submitted:** 2026-12-17T12:10:02.148Z  
 
 ```java
 class Solution {
@@ -77,7 +77,7 @@ class Solution {
 
         int leftSum = 0;
         for (int i = 0; i < nums.length; i++) {
-            if (2 * (leftSum + nums[i]) == totalSum) {
+            if (2 * leftSum + nums[i] == totalSum) {
                 return i;
             }
             leftSum += nums[i];
