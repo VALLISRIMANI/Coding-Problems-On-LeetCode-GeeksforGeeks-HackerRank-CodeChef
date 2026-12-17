@@ -7,7 +7,7 @@ class Solution {
 
         int leftSum = 0;
         for (int i = 0; i < nums.length; i++) {
-            if (2 * (leftSum + nums[i]) == totalSum) {
+            if (2 * leftSum + nums[i] == totalSum) {
                 return i;
             }
             leftSum += nums[i];
