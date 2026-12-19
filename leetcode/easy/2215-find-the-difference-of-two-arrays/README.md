@@ -4,15 +4,17 @@
 
 ## Problem
 
-Given two  **0-indexed**  integer arrays `nums1` and `nums2`, return  *a list*  `answer`  *of size*  `2`  *where:* 
+Given two **0-indexed** integer arrays `nums1` and `nums2`, return *a list* `answer` *of size* `2` *where:* 
 
-- answer[0] is a list of all distinct integers in nums1 which are not present in nums2.
-- answer[1] is a list of all distinct integers in nums2 which are not present in nums1.
+- `answer[0]` *is a list of all **distinct** integers in* `nums1` *which are **not** present in* `nums2` *.* 
+- `answer[1]` *is a list of all **distinct** integers in* `nums2` *which are **not** present in* `nums1`.
 
- **Note**  that the integers in the lists may be returned in  **any**  order.
+ **Note** that the integers in the lists may be returned in **any** order.
 
  
 
+Original
+Java
  **Example 1:** 
 
 ```
@@ -38,15 +40,15 @@ Every integer in nums2 is present in nums1. Therefore, answer[1] = [].
 
  **Constraints:** 
 
-- 1 <= nums1.length, nums2.length <= 1000
-- -1000 <= nums1[i], nums2[i] <= 1000
+- `1 <= nums1.length, nums2.length <= 1000`
+- `-1000 <= nums1[i], nums2[i] <= 1000`
 
 ## Solution
 
 **Language:** Java  
-**Runtime:** 60 ms (beats 9.29%)  
-**Memory:** 47.7 MB (beats 22.50%)  
-**Submitted:** 2026-08-16T17:38:21.413Z  
+**Runtime:** 57 ms (beats 14.03%)  
+**Memory:** 47 MB (beats 53.63%)  
+**Submitted:** 2026-12-19T14:12:35.496Z  
 
 ```java
 class Solution {
