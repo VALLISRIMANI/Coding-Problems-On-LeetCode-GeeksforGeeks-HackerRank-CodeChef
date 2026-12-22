@@ -56,9 +56,9 @@ Node 0 with value 2 is the only node remaining after removing node 1.
 ## Solution
 
 **Language:** Java  
-**Runtime:** 0 ms  
-**Memory:** 41.6 MB  
-**Submitted:** 2026-12-22T10:06:58.795Z  
+**Runtime:** 3 ms (beats 99.69%)  
+**Memory:** 202.2 MB (beats 34.33%)  
+**Submitted:** 2026-12-22T10:07:04.305Z  
 
 ```java
 /**
@@ -73,6 +73,10 @@ Node 0 with value 2 is the only node remaining after removing node 1.
  */
 class Solution {
     public ListNode deleteMiddle(ListNode head) {
+        if (head == null || head.next == null) {
+            return null;
+        }
+        
         ListNode slow = head;
         ListNode fast = head;
         ListNode prev = null;
