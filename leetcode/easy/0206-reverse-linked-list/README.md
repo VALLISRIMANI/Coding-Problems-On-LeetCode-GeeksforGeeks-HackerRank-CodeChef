@@ -4,7 +4,7 @@
 
 ## Problem
 
-Given the `head` of a singly linked list, reverse the list, and return  *the reversed list*.
+Given the `head` of a singly linked list, reverse the list, and return *the reversed list*.
 
  
 
@@ -36,19 +36,19 @@ Output: []
 
  **Constraints:** 
 
-- The number of nodes in the list is the range [0, 5000].
-- -5000 <= Node.val <= 5000
+- The number of nodes in the list is the range `[0, 5000]`.
+- `-5000 <= Node.val <= 5000`
 
  
 
- **Follow up:**  A linked list can be reversed either iteratively or recursively. Could you implement both?
+ **Follow up:** A linked list can be reversed either iteratively or recursively. Could you implement both?
 
 ## Solution
 
 **Language:** Java  
 **Runtime:** 0 ms (beats 100.00%)  
-**Memory:** 43.7 MB (beats 97.52%)  
-**Submitted:** 2026-10-20T05:03:58.190Z  
+**Memory:** 44.1 MB (beats 5.20%)  
+**Submitted:** 2026-12-23T05:58:54.137Z  
 
 ```java
 /**
@@ -68,7 +68,6 @@ class Solution {
         }
 
         ListNode newHead = reverseList(head.next);
-
         head.next.next = head;
         head.next = null;
         
