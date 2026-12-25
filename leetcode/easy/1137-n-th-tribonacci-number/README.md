@@ -12,6 +12,8 @@ Given `n`, return the value of Tn.
 
  
 
+Original
+Java
  **Example 1:** 
 
 ```
@@ -35,15 +37,15 @@ Output: 1389537
 
  **Constraints:** 
 
-- 0 <= n <= 37
-- The answer is guaranteed to fit within a 32-bit integer, ie. answer <= 2^31 - 1.
+- `0 <= n <= 37`
+- The answer is guaranteed to fit within a 32-bit integer, ie. `answer <= 2^31 - 1`.
 
 ## Solution
 
 **Language:** Java  
 **Runtime:** 0 ms (beats 100.00%)  
-**Memory:** 42.4 MB (beats 16.23%)  
-**Submitted:** 2026-09-12T14:21:55.073Z  
+**Memory:** 41.7 MB (beats 32.30%)  
+**Submitted:** 2026-12-25T11:14:56.563Z  
 
 ```java
 class Solution {
