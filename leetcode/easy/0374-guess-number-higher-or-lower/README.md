@@ -12,14 +12,16 @@ Every time you guess wrong, I will tell you whether the number I picked is highe
 
 You call a pre-defined API `int guess(int num)`, which returns three possible results:
 
-- -1: Your guess is higher than the number I picked (i.e. num > pick).
-- 1: Your guess is lower than the number I picked (i.e. num < pick).
-- 0: your guess is equal to the number I picked (i.e. num == pick).
+- `-1`: Your guess is higher than the number I picked (i.e. `num > pick`).
+- `1`: Your guess is lower than the number I picked (i.e. `num < pick`).
+- `0`: your guess is equal to the number I picked (i.e. `num == pick`).
 
-Return  *the number that I picked*.
+Return *the number that I picked*.
 
  
 
+Original
+Java
  **Example 1:** 
 
 ```
@@ -48,15 +50,15 @@ Output: 1
 
  **Constraints:** 
 
-- 1 <= n <= 231 - 1
-- 1 <= pick <= n
+- `1 <= n <= 231 - 1`
+- `1 <= pick <= n`
 
 ## Solution
 
 **Language:** Java  
 **Runtime:** 0 ms (beats 100.00%)  
-**Memory:** 42.2 MB (beats 16.64%)  
-**Submitted:** 2026-08-27T06:52:22.541Z  
+**Memory:** 41.6 MB (beats 32.00%)  
+**Submitted:** 2026-12-29T10:34:06.867Z  
 
 ```java
 /** 
