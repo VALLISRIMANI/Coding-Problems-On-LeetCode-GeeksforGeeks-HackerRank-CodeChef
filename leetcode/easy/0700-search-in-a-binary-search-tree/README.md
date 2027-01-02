@@ -30,17 +30,17 @@ Output: []
 
  **Constraints:** 
 
-- The number of nodes in the tree is in the range [1, 5000].
-- 1 <= Node.val <= 107
-- root is a binary search tree.
-- 1 <= val <= 107
+- The number of nodes in the tree is in the range `[1, 5000]`.
+- `1 <= Node.val <= 107`
+- `root` is a binary search tree.
+- `1 <= val <= 107`
 
 ## Solution
 
 **Language:** Java  
 **Runtime:** 0 ms (beats 100.00%)  
-**Memory:** 46.4 MB (beats 95.91%)  
-**Submitted:** 2026-10-20T06:15:19.993Z  
+**Memory:** 46.9 MB (beats 7.73%)  
+**Submitted:** 2027-01-02T11:15:45.586Z  
 
 ```java
 /**
